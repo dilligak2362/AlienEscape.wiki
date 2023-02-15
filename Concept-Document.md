@@ -12,6 +12,10 @@
   red block that you are trying to get out of the map. In Alien Escape this game will feature aliens where you are an astronaut moving 
   aliens out of the way to escape the level.
 
+1.2 X Statement 
+  
+  Watch out for the Aliens or they will have you trapped forever!!!
+
 2. Game Features 
 
   Unique Selling Points 
