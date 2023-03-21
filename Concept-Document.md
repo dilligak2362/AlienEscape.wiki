@@ -18,14 +18,14 @@
 
 2. Game Features 
 
-  Unique Selling Points 
-  Fun for all ages 
-  Levels are going to look different 
-  Easy to Play  
-  Levels are in Space on the moon
-  There will be background music to match the theme
-  The whole atmosphere of the game is Space
-  Click and drag is the only game mechanic
+  Unique Selling Points. 
+  Fun for all ages. 
+  Levels are going to look different.
+  Easy to Play.  
+  Levels are in Space on the moon.
+  There will be background music to match the theme.
+  The whole atmosphere of the game is Space.
+  Click and drag is the only game mechanic.
 
 3. Game Objectives 
 
